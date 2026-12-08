@@ -1,9 +1,10 @@
 {
-  "updated_at_utc": "2026-12-07T16:39:25.596109+00:00",
-  "event_count": 3,
-  "auto_event_count": 0,
+  "updated_at_utc": "2026-12-08T16:13:21.731638+00:00",
+  "event_count": 8,
+  "auto_event_count": 5,
   "manual_event_count": 3,
   "artists": [
-    "Foo Fighters"
+    "Foo Fighters",
+    "Jack White"
   ]
 }

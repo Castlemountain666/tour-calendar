@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:7d843117cfd479c647f07ffb7d131cd2c9380508@tour-calendar
-DTSTAMP:20261207T163925Z
+DTSTAMP:20261208T161321Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Foo Fighters – One New Zealand Stadium\, Christchurch
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e559ff6de9c25a508a16cb2251c1b6c5468ae079@tour-calendar
-DTSTAMP:20261207T163925Z
+DTSTAMP:20261208T161321Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Foo Fighters – Western Springs Stadium\, Auckland
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b162ce3b55feb8b49ebfed5b0983c2a1fb3c8a@tour-calendar
-DTSTAMP:20261207T163925Z
+DTSTAMP:20261208T161321Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Foo Fighters – HBF Park\, Perth
@@ -46,6 +46,71 @@ DESCRIPTION:Foo Fighters tour/event date. Source: https://foofighters.com
  /tour-dates/. Seed/manual from initial calendar file. Source type: manua
  l
 URL:https://foofighters.com/tour-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf8abbef6c3a426438242b33f4dc94ea1bf1e5b@tour-calendar
+DTSTAMP:20261208T161321Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Jack White – Avondale Brewing Co.
+LOCATION:Avondale Brewing Co.\, Birmingham\, US
+DESCRIPTION:Jack White tour/event date. Source: https://www.livenation.co
+ m/event/1AOZkp7Gkdmu62A/jack-white-live-2027. Automaattisesti luettu läh
+ desivulta. Title: JACK WHITE - LIVE 2027. Source type: auto-jsonld
+URL:https://www.livenation.com/event/1AOZkp7Gkdmu62A/jack-white-live-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f971bcd1025cd0d715441fa631adb9c9206f9ba9@tour-calendar
+DTSTAMP:20261208T161321Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Jack White – WAMU Theater
+LOCATION:WAMU Theater\, Seattle\, US
+DESCRIPTION:Jack White tour/event date. Source: https://www.livenation.co
+ m/event/vvG1HZ_bK5Q_QT/jack-white-live-2027. Automaattisesti luettu lähd
+ esivulta. Title: JACK WHITE ? LIVE 2027. Source type: auto-jsonld
+URL:https://www.livenation.com/event/vvG1HZ_bK5Q_QT/jack-white-live-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da5d2b5b905992eafd5d5473a2841b92f080c890@tour-calendar
+DTSTAMP:20261208T161321Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Jack White – Freedom Mobile Arch
+LOCATION:Freedom Mobile Arch\, Vancouver\, CA
+DESCRIPTION:Jack White tour/event date. Source: https://www.livenation.co
+ m/event/1AoZkp7GkeVvMgl/jack-white-live-2027. Automaattisesti luettu läh
+ desivulta. Title: JACK WHITE - LIVE 2027. Source type: auto-jsonld
+URL:https://www.livenation.com/event/1AoZkp7GkeVvMgl/jack-white-live-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06e57cdf9d86677fa47d38ce6840678720ae044e@tour-calendar
+DTSTAMP:20261208T161321Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Jack White – Outlaw Field at the Idaho Botanical Garden
+LOCATION:Outlaw Field at the Idaho Botanical Garden\, Boise\, US
+DESCRIPTION:Jack White tour/event date. Source: https://www.livenation.co
+ m/event/G5vzZ_b1NWUZv/jack-white-live-2027. Automaattisesti luettu lähde
+ sivulta. Title: Jack White Live 2027. Source type: auto-jsonld
+URL:https://www.livenation.com/event/G5vzZ_b1NWUZv/jack-white-live-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e58e5d78e544e150209e716569cc7fcdaf32465c@tour-calendar
+DTSTAMP:20261208T161321Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Jack White – The Union
+LOCATION:The Union\, Salt Lake City\, US
+DESCRIPTION:Jack White tour/event date. Source: https://www.livenation.co
+ m/event/G5vzZ_b1V09CD/jack-white-live-2027. Automaattisesti luettu lähde
+ sivulta. Title: JACK WHITE - LIVE 2027. Source type: auto-jsonld
+URL:https://www.livenation.com/event/G5vzZ_b1V09CD/jack-white-live-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
